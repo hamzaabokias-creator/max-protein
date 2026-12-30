@@ -1,0 +1,264 @@
+{
+ "config": [
+  {
+   "id": 1,
+   "data": {
+    "brand": "Max Protein",
+    "tagline": "Supplements & Vitamins",
+    "whatsappNumber": "963935273712",
+    "phone": "+963 935 273 712",
+    "instagramUrl": "https://instagram.com/maxprotein.sy",
+    "address": "سوريا - دمشق",
+    "map": {
+     "lat": 33.5138,
+     "lng": 36.2765
+    },
+    "lowStock": 3,
+    "delivery": {
+     "defaultFee": 0,
+     "freeOver": 0,
+     "note": "",
+     "cities": [
+      {
+       "name": "دمشق",
+       "fee": 0
+      },
+      {
+       "name": "حلب",
+       "fee": 0
+      }
+     ]
+    },
+    "payments": [
+     {
+      "id": "cod",
+      "label": "الدفع عند الاستلام",
+      "note": ""
+     }
+    ],
+    "gift": {
+     "enabled": false,
+     "fee": 0
+    },
+    "features": []
+   }
+  }
+ ],
+ "categories": [
+  {
+   "id": "supplements",
+   "name_ar": "المكملات الغذائية",
+   "sort": 0,
+   "active": true
+  },
+  {
+   "id": "gear",
+   "name_ar": "أدوات الرياضة",
+   "sort": 1,
+   "active": true
+  },
+  {
+   "id": "clothing",
+   "name_ar": "الملابس الرياضية",
+   "sort": 2,
+   "active": true
+  },
+  {
+   "id": "accessories",
+   "name_ar": "الإكسسوارات",
+   "sort": 3,
+   "active": true
+  }
+ ],
+ "brands": [],
+ "banners": [],
+ "pages": [],
+ "products": [
+  {
+   "id": 1,
+   "name_ar": "واي بروتين عالي الجودة",
+   "name": "",
+   "category_id": "supplements",
+   "brand_id": null,
+   "description": "بروتين مصل اللبن لدعم بناء العضلات والاستشفاء بعد التمرين.",
+   "images": [],
+   "featured": true,
+   "is_new": false,
+   "active": true,
+   "sort": 1,
+   "variants": [
+    {
+     "id": 10,
+     "label": "1 كغ",
+     "price": 29.99,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    },
+    {
+     "id": 11,
+     "label": "2.27 كغ",
+     "price": 49.99,
+     "old_price": 59.99,
+     "stock": null,
+     "sort": 1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name_ar": "كرياتين مونوهيدرات",
+   "name": "",
+   "category_id": "supplements",
+   "brand_id": null,
+   "description": "لزيادة القوة والأداء بالتمارين العالية الشدة.",
+   "images": [],
+   "featured": true,
+   "is_new": false,
+   "active": true,
+   "sort": 2,
+   "variants": [
+    {
+     "id": 20,
+     "label": "300 غ",
+     "price": 18,
+     "old_price": 22,
+     "stock": null,
+     "sort": 0
+    },
+    {
+     "id": 21,
+     "label": "500 غ",
+     "price": 27,
+     "old_price": null,
+     "stock": null,
+     "sort": 1
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name_ar": "BCAA أحماض أمينية",
+   "name": "",
+   "category_id": "supplements",
+   "brand_id": null,
+   "description": "أحماض أمينية متفرعة تؤخذ أثناء التمرين.",
+   "images": [],
+   "featured": true,
+   "is_new": false,
+   "active": true,
+   "sort": 3,
+   "variants": [
+    {
+     "id": 30,
+     "label": "250 غ",
+     "price": 20,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    },
+    {
+     "id": 31,
+     "label": "400 غ",
+     "price": 28,
+     "old_price": null,
+     "stock": null,
+     "sort": 1
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name_ar": "شيكر Max Protein",
+   "name": "",
+   "category_id": "gear",
+   "brand_id": null,
+   "description": "شيكر رياضي محكم الإغلاق.",
+   "images": [],
+   "featured": false,
+   "is_new": false,
+   "active": true,
+   "sort": 4,
+   "variants": [
+    {
+     "id": 40,
+     "label": "600 مل",
+     "price": 7,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name_ar": "تيشيرت تمرين",
+   "name": "",
+   "category_id": "clothing",
+   "brand_id": null,
+   "description": "تيشيرت رياضي مريح.",
+   "images": [],
+   "featured": false,
+   "is_new": false,
+   "active": true,
+   "sort": 5,
+   "variants": [
+    {
+     "id": 50,
+     "label": "M",
+     "price": 12,
+     "old_price": 15,
+     "stock": null,
+     "sort": 0
+    },
+    {
+     "id": 51,
+     "label": "L",
+     "price": 12,
+     "old_price": 15,
+     "stock": null,
+     "sort": 1
+    },
+    {
+     "id": 52,
+     "label": "XL",
+     "price": 13,
+     "old_price": null,
+     "stock": null,
+     "sort": 2
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name_ar": "كفوف حديد",
+   "name": "",
+   "category_id": "accessories",
+   "brand_id": null,
+   "description": "كفوف لتثبيت القبضة وحماية اليدين.",
+   "images": [],
+   "featured": false,
+   "is_new": false,
+   "active": true,
+   "sort": 6,
+   "variants": [
+    {
+     "id": 60,
+     "label": "M",
+     "price": 9,
+     "old_price": null,
+     "stock": null,
+     "sort": 0
+    },
+    {
+     "id": 61,
+     "label": "L",
+     "price": 9,
+     "old_price": null,
+     "stock": null,
+     "sort": 1
+    }
+   ]
+  }
+ ]
+}
