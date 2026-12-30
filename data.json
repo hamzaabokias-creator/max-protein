@@ -103,14 +103,16 @@
      "price": 29.99,
      "old_price": null,
      "stock": null,
+     "sku": "",
      "sort": 0
     },
     {
      "id": 11,
      "label": "2.27 كغ",
      "price": 49.99,
-     "old_price": 59.99,
+     "old_price": null,
      "stock": null,
+     "sku": "",
      "sort": 1
     }
    ]
