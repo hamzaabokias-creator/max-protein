@@ -5,13 +5,14 @@
    "data": {
     "brand": "Max Protein",
     "tagline": "Supplements & Vitamins",
-    "whatsappNumber": "963935273712",
-    "phone": "+963 935 273 712",
+    "whatsappNumber": "963986958919",
+    "phone": "+963986958919",
     "instagramUrl": "https://instagram.com/maxprotein.sy",
     "address": "سوريا - دمشق",
     "map": {
      "lat": 33.5138,
-     "lng": 36.2765
+     "lng": 36.2765,
+     "url": ""
     },
     "lowStock": 3,
     "delivery": {
@@ -40,7 +41,16 @@
      "enabled": false,
      "fee": 0
     },
-    "features": []
+    "features": [],
+    "logoLight": null,
+    "logoDark": null,
+    "color": "",
+    "email": "",
+    "hours": "",
+    "facebookUrl": "",
+    "tiktokUrl": "",
+    "announcement": "",
+    "announcementOn": false
    }
   }
  ],
